@@ -1,6 +1,6 @@
 name = "MetropolizedForestRecom"
 uuid = "f1e60ccc-08a2-41db-b5d4-22e81ab96e15"
-version = "0.1.9"
+version = "0.1.10"
 authors = ["Gregory Herschlag <gjh@math.duke.edu> , Jonathan Mattingly <jonm@math.duke.edu> and contributors"]
 
 [deps]
@@ -18,7 +18,7 @@ SimpleWeightedGraphs = "47aef6b3-ad0c-573a-a1e2-d07658019622"
 TranscodingStreams = "3bb67fe8-82b1-5028-8e26-92a6c54297fa"
 
 [compat]
-AtlasIO = "0.1.2, 0.2"
+AtlasIO = "0.2.6"
 CodecBzip2 = "0.8"
 CodecZlib = "0.7"
 Combinatorics = "1"
