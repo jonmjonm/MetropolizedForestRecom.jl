@@ -1,6 +1,6 @@
 name = "MetropolizedForestRecom"
 uuid = "f1e60ccc-08a2-41db-b5d4-22e81ab96e15"
-version = "0.1.10"
+version = "0.1.11"
 authors = ["Gregory Herschlag <gjh@math.duke.edu> , Jonathan Mattingly <jonm@math.duke.edu> and contributors"]
 
 [deps]
