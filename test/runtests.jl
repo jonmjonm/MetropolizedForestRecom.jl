@@ -102,6 +102,7 @@ tests = [
     "global_coarse_excess", # test the global coarse-node excess constraint
     "global_missing_packed_dists", # test the global missing packed-district constraint
     "parse_base_measure_gamma", # loading a base sample whose atlas stores gamma as 0.0 / 1.0
+    "compressed_graph_json", # graph files as .json, .json.gz and .json.bz2
     ]
 @testset verbose = true "Example Graph Tests" begin
     for t in tests

@@ -629,7 +629,7 @@ function MultiLevelGraph(
     filepath::AbstractString,
     pop_col::AbstractString,
     levels::Union{String, Vector{String}};
-    inc_node_data::Set{String}=Set(),
+    inc_node_data::Set{String}=Set{String}(),
     edge_weights::String="connections",
     bpop_col=nothing,
     vap_col=nothing,
